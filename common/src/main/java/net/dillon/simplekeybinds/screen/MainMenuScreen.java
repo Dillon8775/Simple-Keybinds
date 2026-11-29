@@ -16,8 +16,7 @@ import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.gui.screens.options.controls.KeyBindsScreen;
 import net.minecraft.network.chat.Component;
 
-import static net.dillon.dillonlib.task.ClientTasks.openDebugEntriesScreen;
-import static net.dillon.dillonlib.task.ClientTasks.openScreen;
+import static net.dillon.dillonlib.task.ClientTasks.*;
 import static net.dillon.dillonlib.widespread.DillonsWidgets.createMultiLineText;
 import static net.dillon.dillonlib.widespread.DillonsWidgets.finalizeHeaderAndFooter;
 import static net.dillon.simplekeybinds.helper.ModConstants.MOD_INFO;
@@ -47,6 +46,11 @@ public class MainMenuScreen extends DillonLibScreen {
                 .width(200)
                 .build();
 
+        AbstractWidget reportABug = Button.builder(Component.translatable("simplekeybinds.menu.report_a_bug"),
+                        b -> openLink(this, "https://github.com/Dillon8775/Simple-Keybinds/issues"))
+                .width(200)
+                .build();
+
         GridBuilder builder = GridBuilder.create(this)
                 .setRowSpacing(12)
                 .setColumnSpacing(12);
@@ -59,6 +63,7 @@ public class MainMenuScreen extends DillonLibScreen {
         builder.fillRowAndCenter(keybinds);
         builder.fillRowAndCenter(settings);
         builder.fillRowAndCenter(debugHuds);
+        builder.fillRowAndCenter(reportABug);
 
         builder.fillRow(
                 DillonsWidgets.createVersionLabel(MOD_INFO, this),

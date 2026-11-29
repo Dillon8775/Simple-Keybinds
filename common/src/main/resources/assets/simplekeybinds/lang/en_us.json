@@ -10,6 +10,7 @@
   "simplekeybinds.menu.keybinds.tooltip": "View and setup all simple keybinds...",
   "simplekeybinds.menu.settings": "Mod Settings...",
   "simplekeybinds.menu.debug_huds": "Debug HUDs...",
+  "simplekeybinds.menu.report_a_bug": "Report a bug...",
 
   "simplekeybinds.options.title": "Simple Keybinds Settings",
   "simplekeybinds.options.fog": "Fog",
