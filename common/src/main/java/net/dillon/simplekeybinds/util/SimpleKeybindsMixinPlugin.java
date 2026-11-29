@@ -23,10 +23,10 @@ public class SimpleKeybindsMixinPlugin extends MixinPluginUtil {
     @Override
     public List<PredicateEntry> entries() {
         return List.of(
-                PredicateEntry.ofWarn(
+                PredicateEntry.ofInfo(
                         PredicateEntry.fabricAndNeoForge("%sFogRendererMixin"),
-                        DillonLibModReferences.isModLoaded(DillonLibModReferences.QUALITY_OF_QUESO) || DillonLibModReferences.isModLoaded(DillonLibModReferences.SPEEDRUNNER_MOD),
-                        "Quality of Queso mod or Speedrunner Mod is loaded, and those mods already change fog functionality."
+                        DillonLibModReferences.isModLoaded(DillonLibModReferences.QUALITY_OF_QUESO),
+                        "Quality of Queso is loaded, which adds versatile fog support"
                 )
         );
     }
