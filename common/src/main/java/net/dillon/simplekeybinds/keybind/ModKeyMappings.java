@@ -166,40 +166,40 @@ public class ModKeyMappings {
             })
             .build();
 
-    public static final ManagedKeyMapping CHANGE_MASTER_VOLUME = Kuma.createKeyMapping(simpleKeybindsIdentifier("master_volume"))
+    public static final ManagedKeyMapping MASTER_VOLUME = Kuma.createKeyMapping(simpleKeybindsIdentifier("master_volume"))
             .overrideCategory(SCROLLING_CATEGORY)
             .withDefault(InputBinding.key(InputConstants.KEY_M))
             .withContext(KeyConflictContext.WORLD)
             .build();
 
-    public static final ManagedKeyMapping CHANGE_RENDER_DISTANCE = Kuma.createKeyMapping(simpleKeybindsIdentifier("render_distance"))
+    public static final ManagedKeyMapping RENDER_DISTANCE = Kuma.createKeyMapping(simpleKeybindsIdentifier("render_distance"))
             .overrideCategory(SCROLLING_CATEGORY)
             .withDefault(InputBinding.key(InputConstants.KEY_R))
             .withContext(KeyConflictContext.WORLD)
             .build();
 
-    public static final ManagedKeyMapping CHANGE_ENTITY_DISTANCE = Kuma.createKeyMapping(simpleKeybindsIdentifier("entity_distance"))
+    public static final ManagedKeyMapping ENTITY_DISTANCE = Kuma.createKeyMapping(simpleKeybindsIdentifier("entity_distance"))
             .overrideCategory(SCROLLING_CATEGORY)
             .withContext(KeyConflictContext.WORLD)
             .build();
 
-    public static final ManagedKeyMapping CHANGE_BRIGHTNESS = Kuma.createKeyMapping(simpleKeybindsIdentifier("brightness"))
+    public static final ManagedKeyMapping BRIGHTNESS = Kuma.createKeyMapping(simpleKeybindsIdentifier("brightness"))
             .overrideCategory(SCROLLING_CATEGORY)
             .withDefault(InputBinding.key(InputConstants.KEY_B))
             .withContext(KeyConflictContext.WORLD)
             .build();
 
-    public static final ManagedKeyMapping CHANGE_FOV = Kuma.createKeyMapping(simpleKeybindsIdentifier("fov"))
+    public static final ManagedKeyMapping FOV = Kuma.createKeyMapping(simpleKeybindsIdentifier("fov"))
             .overrideCategory(SCROLLING_CATEGORY)
             .withContext(KeyConflictContext.WORLD)
             .build();
 
-    public static final ManagedKeyMapping CHANGE_DEBUG_GUI_SCALE = Kuma.createKeyMapping(simpleKeybindsIdentifier("debug_gui_scale"))
+    public static final ManagedKeyMapping DEBUG_GUI_SCALE = Kuma.createKeyMapping(simpleKeybindsIdentifier("debug_gui_scale"))
             .overrideCategory(SCROLLING_CATEGORY)
             .withContext(KeyConflictContext.WORLD)
             .build();
 
-    public static final ManagedKeyMapping CHANGE_GUI_SCALE = Kuma.createKeyMapping(simpleKeybindsIdentifier("gui_scale"))
+    public static final ManagedKeyMapping GUI_SCALE = Kuma.createKeyMapping(simpleKeybindsIdentifier("gui_scale"))
             .overrideCategory(SCROLLING_CATEGORY)
             .withDefault(InputBinding.key(InputConstants.KEY_G))
             .withContext(KeyConflictContext.WORLD)

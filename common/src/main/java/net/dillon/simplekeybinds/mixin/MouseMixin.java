@@ -39,7 +39,7 @@ public class MouseMixin {
         float min;
         float max;
         float delta;
-        if (ModKeyMappings.CHANGE_BRIGHTNESS.isActiveAndDown()) {
+        if (ModKeyMappings.BRIGHTNESS.isActiveAndDown()) {
             if (ModKeyMappings.autoBrightness()) {
                 return;
             }
@@ -52,7 +52,7 @@ public class MouseMixin {
             this.minecraft.options.gamma().set((double)gamma);
             this.sendMessage(Component.translatable("simplekeybinds.changed_brightness", (int)(gamma * 100)).append("%").withStyle(ChatFormatting.GREEN));
             ci.cancel();
-        } else if (ModKeyMappings.CHANGE_DEBUG_GUI_SCALE.isActiveAndDown()) {
+        } else if (ModKeyMappings.DEBUG_GUI_SCALE.isActiveAndDown()) {
             min = 1;
             max = ModHelper.getMaxGuiScale();
             int scale = this.minecraft.options.debugGuiScale().get();
@@ -63,7 +63,7 @@ public class MouseMixin {
             System.out.println("going");
             this.sendMessage(Component.translatable("simplekeybinds.changed_debug_gui_scale", scale));
             ci.cancel();
-        } else if (ModKeyMappings.CHANGE_GUI_SCALE.isActiveAndDown()) {
+        } else if (ModKeyMappings.GUI_SCALE.isActiveAndDown()) {
             min = 1;
             max = ModHelper.getMaxGuiScale();
             int scale = this.minecraft.options.guiScale().get();
@@ -73,7 +73,7 @@ public class MouseMixin {
             this.minecraft.options.guiScale().set(scale);
             this.sendMessage(Component.translatable("simplekeybinds.changed_gui_scale", scale));
             ci.cancel();
-        } else if (ModKeyMappings.CHANGE_FOV.isActiveAndDown()) {
+        } else if (ModKeyMappings.FOV.isActiveAndDown()) {
             min = 30;
             max = 110;
             int fov = this.minecraft.options.fov().get();
@@ -83,7 +83,7 @@ public class MouseMixin {
             this.minecraft.options.fov().set(fov);
             this.sendMessage(Component.translatable("simplekeybinds.changed_fov", fov));
             ci.cancel();
-        } else if (ModKeyMappings.CHANGE_MASTER_VOLUME.isActiveAndDown()) {
+        } else if (ModKeyMappings.MASTER_VOLUME.isActiveAndDown()) {
             if (muted) {
                 this.sendMessage(Component.translatable("simplekeybinds.cant_change_volume"));
                 return;
@@ -97,7 +97,7 @@ public class MouseMixin {
             this.minecraft.options.getSoundSourceOptionInstance(SoundSource.MASTER).set(volume);
             this.sendMessage(Component.translatable("simplekeybinds.changed_master_volume", (int)(volume * 100)).append(Component.literal("%")));
             ci.cancel();
-        } else if (ModKeyMappings.CHANGE_RENDER_DISTANCE.isActiveAndDown()) {
+        } else if (ModKeyMappings.RENDER_DISTANCE.isActiveAndDown()) {
             min = 2;
             max = 32;
             int renderDistance = this.minecraft.options.renderDistance().get();
@@ -111,7 +111,7 @@ public class MouseMixin {
                                     renderDistance > 29 ? ChatFormatting.DARK_RED :
                                             ChatFormatting.RED));
             ci.cancel();
-        } else if (ModKeyMappings.CHANGE_ENTITY_DISTANCE.isActiveAndDown()) {
+        } else if (ModKeyMappings.ENTITY_DISTANCE.isActiveAndDown()) {
             min = 0.5F;
             max = 5.0F;
             float entityDistance = this.minecraft.options.entityDistanceScaling().get().floatValue();
