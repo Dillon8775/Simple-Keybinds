@@ -5,7 +5,6 @@ import net.dillon.dillonlib.client.component.UpdatableSpriteButton;
 import net.dillon.simplekeybinds.platform.SimpleKeybindsPlatforms;
 import net.dillon.simplekeybinds.screen.MainMenuScreen;
 import net.minecraft.client.Options;
-import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.client.renderer.fog.FogData;
 import net.minecraft.network.chat.Component;
@@ -16,8 +15,7 @@ import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.level.material.FogType;
 
-import static net.dillon.dillonlib.task.ClientTasks.getMinecraft;
-import static net.dillon.dillonlib.task.ClientTasks.openScreen;
+import static net.dillon.dillonlib.task.ClientTasks.*;
 import static net.dillon.simplekeybinds.helper.ModConstants.MOD_ID;
 import static net.dillon.simplekeybinds.helper.ModConstants.MOD_INFO;
 import static net.dillon.simplekeybinds.option.OptionInstances.client;
@@ -42,12 +40,12 @@ public class ModHelper {
     /**
      * @return the menu button for Simple Keybinds.
      */
-    public static UpdatableSpriteButton createMenuButton(Screen parent) {
+    public static UpdatableSpriteButton createMenuButton() {
         return UpdatableSpriteButton.builder(
                 "Simple Keybinds Main Menu",
                 Component.translatable("simplekeybinds"),
                 ModConstants.LOGO,
-                b -> openScreen(new MainMenuScreen(parent))
+                b -> openScreen(new MainMenuScreen(getScreen()))
         )
                 .updateSupplier(MOD_INFO::hasUpdate)
                 .tooltip(Component.translatable("simplekeybinds.title"))

@@ -12,8 +12,6 @@ import net.minecraft.core.WritableRegistry;
 
 import java.util.List;
 
-import static net.dillon.dillonlib.task.ClientTasks.getScreen;
-
 public class ClientSimpleKeybindsPlatform extends ClientModPlatform {
 
     @Override
@@ -29,9 +27,8 @@ public class ClientSimpleKeybindsPlatform extends ClientModPlatform {
     @Override
     public List<PlatformMenuButton> menuButtons() {
         return List.of(
-                PlatformMenuButton.builder(
-                        ModHelper.createMenuButton(getScreen())
-                ).build()
+                PlatformMenuButton.builder(ModHelper.createMenuButton())
+                        .build()
         );
     }
 }
