@@ -6,8 +6,6 @@ import dev.isxander.yacl3.api.controller.TickBoxControllerBuilder;
 import dev.isxander.yacl3.impl.controller.BooleanControllerBuilderImpl;
 import net.dillon.dillonlib.client.util.DebugTextAlignment;
 import net.dillon.dillonlib.core.DillonLibModReferences;
-import net.dillon.dillonlib.util.YaclOneConfigBridge;
-import net.dillon.simplekeybinds.helper.ModConstants;
 import net.dillon.simplekeybinds.option.Messages;
 import net.dillon.simplekeybinds.option.ModClientOptions;
 import net.minecraft.network.chat.Component;
@@ -65,10 +63,7 @@ public class ConfigurationScreen {
                                 )
                                 .build()
                 )
-                .save(() -> {
-                    ModClientOptions.INSTANCE.save();
-                    YaclOneConfigBridge.reparse(ModConstants.MOD_ID, configScreen());
-                })
+                .save(ModClientOptions.INSTANCE::save)
                 .build();
     }
 }
