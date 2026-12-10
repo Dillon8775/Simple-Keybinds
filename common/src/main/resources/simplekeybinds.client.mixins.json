@@ -4,6 +4,9 @@
   "package": "net.dillon.simplekeybinds.mixin",
   "plugin": "net.dillon.simplekeybinds.mixin.ConditionalMixinPlugin",
   "client": [
+    "DebugScreenEntryListMixin",
+    "HudMixin",
+    "KeyboardHandlerMixin",
     "MouseMixin"
   ],
   "injectors": {

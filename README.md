@@ -32,7 +32,7 @@
 
 <hr>
 
-<details>
+<details open>
   <summary>
     <h2>⌨ Keybinds</h2>
   </summary>
@@ -52,6 +52,8 @@
     <li>Clear Chat</li>
     <li>Show Advanced Tooltips</li>
     <sub><i>No default bindings.</i></sub>
+    <br><br>
+    <li>Force-Hide All Debug Text ➜ <i>Debug Modifier Key</i> + <b>`</b></li>
   </ul>
 </details>
 

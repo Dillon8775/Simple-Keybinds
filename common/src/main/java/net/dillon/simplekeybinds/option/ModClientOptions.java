@@ -9,6 +9,7 @@ public class ModClientOptions {
     public boolean autoBrightness = false;
     public Messages messages = Messages.OVERLAY;
     public DebugTextAlignment debugTextAlignment = DebugTextAlignment.AUTO;
+    public boolean forceHideDebugText = false;
 
     public static class ModClientOptionsHandler extends BaseOptions<ModClientOptions> {
 

@@ -6,8 +6,6 @@ import net.minecraft.resources.Identifier;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-import static net.dillon.simplekeybinds.helper.ModHelper.simpleKeybindsIdentifier;
-
 /**
  * Constant values for Simple Keybinds.
  */
@@ -19,5 +17,5 @@ public class ModConstants {
             Component.translatable("simplekeybinds")
     );
     public static final Logger LOGGER = LoggerFactory.getLogger("Simple Keybinds");
-    public static final Identifier LOGO = simpleKeybindsIdentifier("simplekeybinds");
+    public static final Identifier LOGO = ModHelper.simpleKeybindsIdentifier("logo");
 }

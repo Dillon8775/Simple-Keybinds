@@ -205,6 +205,12 @@ public class ModKeyMappings {
             .withContext(KeyConflictContext.WORLD)
             .build();
 
+    public static final ManagedKeyMapping FORCE_HIDE_DEBUG_TEXT = Kuma.createKeyMapping(simpleKeybindsIdentifier("force_hide_debug_text"))
+            .overrideCategory(KeyMapping.Category.DEBUG)
+            .withDefault(InputBinding.key(InputConstants.KEY_GRAVE))
+            .withContext(KeyConflictContext.UNIVERSAL)
+            .build();
+
     /**
      * @return if auto brightness is enabled, and sends a message to the player.
      */

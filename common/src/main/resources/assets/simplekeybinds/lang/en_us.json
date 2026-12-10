@@ -12,7 +12,9 @@
   "simplekeybinds.menu.debug_huds": "Debug HUDs...",
   "simplekeybinds.menu.report_a_bug": "Report a bug...",
 
-  "simplekeybinds.options.title": "Simple Keybinds Settings",
+  "simplekeybinds.options.title": "Simple Keybinds",
+  "simplekeybinds.options.settings": "Settings",
+  "simplekeybinds.options.settings.description": "Configure Simple Keybinds settings.",
   "simplekeybinds.options.fog": "Fog",
   "simplekeybinds.options.fog.description": "Toggle fog.\n§7If this option is grayed out, that means a conflicting mod is loaded that provides more configuration with fog.",
   "simplekeybinds.options.auto_brightness": "Auto-Brightness",
@@ -44,6 +46,7 @@
   "key.simplekeybinds.fov": "FOV",
   "key.simplekeybinds.gui_scale": "GUI Scale",
   "key.simplekeybinds.debug_gui_scale": "Debug GUI Scale",
+  "key.simplekeybinds.force_hide_debug_text": "Force Hide All Debug Text",
 
   "simplekeybinds.changed_master_volume": "Volume: %s",
   "simplekeybinds.changed_render_distance": "Render Distance: %s chunks",
@@ -53,6 +56,9 @@
   "simplekeybinds.changed_fov": "FOV: %s",
   "simplekeybinds.changed_gui_scale": "GUI Scale: %s",
   "simplekeybinds.changed_debug_gui_scale": "Debug GUI Scale: %s",
+  "simplekeybinds.hid_debug_text": "Hid debug text",
+  "simplekeybinds.show_debug_text": "Enabled debug text",
+  "simplekeybinds.debug_text_hidden": "Debug text is hidden!",
 
   "simplekeybinds.fog.on": "Fog: on",
   "simplekeybinds.fog.off": "Fog: off",

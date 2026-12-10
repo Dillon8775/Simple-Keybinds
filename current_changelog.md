@@ -1,5 +1,4 @@
-# Version 1.4.10
-- Update to Minecraft 26.4.
-- Now requires [DillonLib](https://modrinth.com/mod/dillon-lib) version 1.3 or higher.
-- Due to DillonLib changes, removed the menu button option.
-- Revamp main menu screen.
+# Version 1.4.12
+- Added a keybind to force hide all debug text (default key = <b>`</b>)
+- Polish mod icon.
+- Polished Mod Settings screen.
