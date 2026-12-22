@@ -1,13 +1,13 @@
 package net.dillon.simplekeybinds.debug;
 
-import net.dillon.dillonlib.client.component.DebugBuilder;
+import net.dillon.dillonlib.client.component.builder.DebugBuilder;
 import net.minecraft.client.gui.components.debug.DebugEntryCategory;
 import net.minecraft.client.gui.components.debug.DebugGroup;
 import net.minecraft.client.gui.components.debug.DebugScreenEntry;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceKey;
 
-import static net.dillon.dillonlib.client.component.DebugBuilder.basicDebugCategory;
+import static net.dillon.dillonlib.client.component.builder.DebugBuilder.basicDebugCategory;
 import static net.dillon.dillonlib.factory.ClientFactories.createDebugEntryKey;
 import static net.dillon.simplekeybinds.helper.ModHelper.simpleKeybindsIdentifier;
 import static net.dillon.simplekeybinds.option.OptionInstances.client;

@@ -1,7 +1,7 @@
 package net.dillon.simplekeybinds.screen;
 
-import net.dillon.dillonlib.client.component.DoneButtonBuilder;
-import net.dillon.dillonlib.client.component.GridBuilder;
+import net.dillon.dillonlib.client.component.builder.DoneButtonBuilder;
+import net.dillon.dillonlib.client.component.builder.GridBuilder;
 import net.dillon.dillonlib.client.screen.DillonLibScreen;
 import net.dillon.dillonlib.client.util.KeybindScrollHelper;
 import net.dillon.dillonlib.task.ClientTasks;

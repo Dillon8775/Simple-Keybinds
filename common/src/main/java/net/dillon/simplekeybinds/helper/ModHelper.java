@@ -1,7 +1,7 @@
 package net.dillon.simplekeybinds.helper;
 
 import net.blay09.mods.balm.Balm;
-import net.dillon.dillonlib.client.component.UpdatableSpriteButton;
+import net.dillon.dillonlib.client.component.button.UpdatableSpriteButton;
 import net.dillon.simplekeybinds.platform.SimpleKeybindsPlatforms;
 import net.dillon.simplekeybinds.screen.MainMenuScreen;
 import net.minecraft.client.Options;
@@ -48,7 +48,7 @@ public class ModHelper {
                 b -> openScreen(new MainMenuScreen(getScreen()))
         )
                 .updateSupplier(MOD_INFO::hasUpdate)
-                .tooltip(Component.translatable("simplekeybinds.title"))
+                .message(Component.translatable("simplekeybinds.title"))
                 .build();
     }
 

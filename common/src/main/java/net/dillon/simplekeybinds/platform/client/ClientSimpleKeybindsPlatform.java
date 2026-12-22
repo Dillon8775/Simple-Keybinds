@@ -1,6 +1,6 @@
 package net.dillon.simplekeybinds.platform.client;
 
-import net.dillon.dillonlib.client.component.PlatformMenuButton;
+import net.dillon.dillonlib.client.component.button.PlatformMenuButton;
 import net.dillon.dillonlib.platform.client.ClientModPlatform;
 import net.dillon.simplekeybinds.callback.MuteCallback;
 import net.dillon.simplekeybinds.debug.BrightnessDebugEntry;
